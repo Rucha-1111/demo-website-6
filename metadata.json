@@ -1,0 +1,6 @@
+{
+  "name": "Vanguard Chartered Accountants",
+  "description": "A highly polished, premium corporate website for Vanguard Chartered Accountants. Built to project absolute trust, featuring dynamic interactive statistics, an industry sector explorer, comprehensive services, detailed expert profiles, financial calculators, tax-season insights, and an elegant consult booking system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
